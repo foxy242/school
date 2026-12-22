@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Гра «Сокіл» («Джура») — Ліцейський рій</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <div class="container nav-wrap">
+      <a href="#top" class="brand">Рій «Степові соколи»</a>
+      <button class="menu-btn" id="menuBtn" type="button">Меню</button>
+      <nav id="mainNav">
+        <a href="#history">Історія гри</a>
+        <a href="#biography">Наш рій</a>
+        <a href="#deeds">Корисні справи</a>
+        <a href="#achievements">Досягнення</a>
+        <a href="#participants">Учасники</a>
+        <a href="#gallery">Галерея</a>
+        <a href="#impact">Вплив гри</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container">
+        <span class="badge">Всеукраїнська гра «Сокіл» («Джура»)</span>
+        <h1>Ліцейський осередок козацького гарту та громадянської зрілості</h1>
+        <p>Замініть назву ліцею, гасло, фото та записи у файлі script.js, щоб отримати готову сторінку вашого рою.</p>
+        <a href="#biography" class="btn">Дізнатися про наш рій</a>
+      </div>
+    </section>
+
+    <section id="history">
+      <div class="container">
+        <h2 class="section-title">1. Історична довідка про Гру «Джура»</h2>
+        <p class="section-sub">Всеукраїнська дитячо-юнацька військово-патріотична гра «Сокіл» («Джура») поєднує традиції козацького виховання з сучасною командною підготовкою.</p>
+        <div class="grid-2">
+          <div class="card">
+            <h3>Витоки та принципи</h3>
+            <p>В історії України джурами називали молодих помічників і учнів досвідчених козаків. Вони навчалися вправності, взаємовиручки, поваги до старших та відповідальності за громаду.</p>
+            <p class="meta">Головний орієнтир гри: духовність, патріотизм і братерство.</p>
+          </div>
+          <div class="grid-2" id="directionsGrid"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="biography">
+      <div class="container">
+        <h2 class="section-title">2. Біографія ліцейської «Джури»</h2>
+        <p class="section-sub">Візитівка рою та основні етапи розвитку осередку в ліцеї.</p>
+        <div class="grid-2">
+          <div class="card">
+            <span class="tag">Візитівка рою</span>
+            <h3>Рій «Степові соколи» ([Назва ліцею])</h3>
+            <p><strong>Девіз:</strong> «Сила в єдності, честь у вчинках».</p>
+            <p><strong>Емблема:</strong> стилізований сокіл і щит як знак пильності та взаємної підтримки.</p>
+            <p><strong>Виховник:</strong> [Прізвище та ім'я керівника]</p>
+            <p><strong>Ройовий:</strong> [Прізвище та ім'я ройового]</p>
+          </div>
+          <div class="card">
+            <h3>Хронологія становлення</h3>
+            <div class="timeline" id="timelineList"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="deeds">
+      <div class="container">
+        <h2 class="section-title">3. Корисні справи</h2>
+        <p class="section-sub">Щоденні ініціативи рою: волонтерство, екологічні акції, підтримка захисників і турбота про простір ліцею.</p>
+        <div class="grid-3" id="deedsGrid"></div>
+      </div>
+    </section>
+
+    <section id="achievements">
+      <div class="container">
+        <h2 class="section-title">4. Досягнення</h2>
+        <p class="section-sub">Ключові показники та перемоги рою з фільтрацією за етапами гри.</p>
+        <div class="stats" id="statsGrid"></div>
+        <div class="filters" id="achievementFilters"></div>
+        <div class="grid-3" id="achievementsGrid"></div>
+      </div>
+    </section>
+
+    <section id="participants">
+      <div class="container">
+        <h2 class="section-title">5. Учасники різних років</h2>
+        <p class="section-sub">Оберіть навчальний рік, щоб переглянути склад рою та пам'ятну подію покоління.</p>
+        <div class="tabs" id="yearTabs"></div>
+        <div class="card" id="rosterCard"></div>
+      </div>
+    </section>
+
+    <section id="gallery">
+      <div class="container">
+        <h2 class="section-title">Фотогалерея рою</h2>
+        <p class="section-sub">Натисніть на будь-яке фото, щоб відкрити його на весь екран. Гортати можна кнопками або стрілками клавіатури.</p>
+        <div class="grid-3" id="galleryGrid"></div>
+      </div>
+    </section>
+
+    <section id="impact">
+      <div class="container">
+        <h2 class="section-title">6. Як участь у «Джурі» вплинула на становлення особистості</h2>
+        <p class="section-sub">Короткі історії учасників і випускників про навички, які залишилися з ними після таборувань і змагань.</p>
+        <div class="story-box" id="storyBox"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-wrap">
+      <div>
+        <strong>[Назва вашого ліцею] — осередок гри «Джура»</strong>
+        <p class="footer-note">Адреса, телефон і посилання на сторінку ліцею</p>
+      </div>
+      <a href="#top" class="btn">Повернутися нагору</a>
+    </div>
+  </footer>
+
+  <dialog id="awardModal">
+    <h3 id="modalTitle"></h3>
+    <p id="modalBody" class="modal-body"></p>
+    <button type="button" class="btn" id="closeModal">Закрити</button>
+  </dialog>
+
+  <div class="lightbox" id="lightbox" hidden>
+    <button type="button" class="lb-close" id="lbClose" aria-label="Закрити">✕</button>
+    <button type="button" class="lb-nav lb-prev" id="lbPrev" aria-label="Попереднє фото">‹</button>
+    <figure class="lb-figure">
+      <img id="lbImg" src="" alt="" />
+      <figcaption id="lbCaption"></figcaption>
+    </figure>
+    <button type="button" class="lb-nav lb-next" id="lbNext" aria-label="Наступне фото">›</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
